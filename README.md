@@ -13,7 +13,8 @@ A task-management REST API built with Python and FastAPI. The project demonstrat
 - SQLAlchemy ORM with SQLite by default and PostgreSQL configuration support
 - Pydantic request validation and structured HTTP errors
 - Interactive Swagger UI and OpenAPI documentation
-- Pytest coverage for authentication, authorization, validation, and task workflows
+- Pytest coverage for authentication, authorization, validation, task workflows, SQLite foreign-key enforcement, and cascade behavior
+- Docker image runs as a dedicated non-root user
 
 ## Technology stack
 
