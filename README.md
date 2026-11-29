@@ -223,6 +223,7 @@ Render generates `JWT_SECRET_KEY` and injects the managed PostgreSQL connection 
 
 ### Deployment status
 
-- Provider configuration: committed in `render.yaml`.
-- Public service URL: pending creation in the Render dashboard.
-- Health check: `/health` (verify after deployment).
+- **Render service:** [https://taskflow-api-e179.onrender.com](https://taskflow-api-e179.onrender.com)
+- **Render deploy state:** Render reports the latest deployment as `live`.
+- **Health check:** `/health` is configured in Render. An external HTTP response has not yet been independently verified, so treat the URL as a deployment endpoint rather than a confirmed healthy demo.
+- **Database:** The current Render PostgreSQL resource is on the free plan and is scheduled to expire on **December 26, 2026**. Export important data and arrange a persistent database before that date. Do not store important or personal data in this temporary demo database.
