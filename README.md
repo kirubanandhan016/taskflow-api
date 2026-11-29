@@ -181,7 +181,7 @@ The repository's GitHub Actions workflow runs automated tests using isolated SQL
 
 ## Scope and future improvements
 
-This is a learning and portfolio project, not a production service. Potential next improvements include Alembic migrations, pagination and filtering, refresh-token rotation and revocation, rate limiting, structured logging, and deployment hardening.
+This is a learning and portfolio project, not a production service. Potential next improvements include refresh-token rotation and revocation, pagination and filtering, rate limiting, structured logging, PostgreSQL end-to-end workflow tests, and deployment hardening.
 
 ## Author
 
